@@ -2,10 +2,10 @@ TABLE EMI_POLNA(YYY,GROUP,EMIPOLSET) 'Emission policy data; default for the LIM_
 
      ALL_SECTORS . LIM_CO2
                           
-2025           949775700.0
-2030           830787000.0
-2035           514021500.0
-2040           197256100.0
-2045            98628000.0
+2025          1013743000.0
+2030           879391500.0
+2035           537405900.0
+2040           195420300.0
+2045            97710200.0
 2050                   EPS
 ;
