@@ -163,13 +163,13 @@ $label NO_BIOGAS
 2050                                                                                                                                .    DK011_A .    BioFT_Avi_50                
 2050                                                                                                                                .    DK011_A .    BioFT_Mar_50                
 *                                                                                                                                                                                 
-2020                                                                                                                                .    DK011_A .    BioFT_H2_20                 
-2025                                                                                                                                .    DK011_A .    BioFT_H2_25                 
-2030                                                                                                                                .    DK011_A .    BioFT_H2_30                 
-2035                                                                                                                                .    DK011_A .    BioFT_H2_35                 
-2040                                                                                                                                .    DK011_A .    BioFT_H2_40                 
-2045                                                                                                                                .    DK011_A .    BioFT_H2_45                 
-2050                                                                                                                                .    DK011_A .    BioFT_H2_50                 
+*2020                                                                                                                                .    DK011_A .    BioFT_H2_20                 
+*2025                                                                                                                                .    DK011_A .    BioFT_H2_25                 
+*2030                                                                                                                                .    DK011_A .    BioFT_H2_30                 
+*2035                                                                                                                                .    DK011_A .    BioFT_H2_35                 
+*2040                                                                                                                                .    DK011_A .    BioFT_H2_40                 
+*2045                                                                                                                                .    DK011_A .    BioFT_H2_45                 
+*2050                                                                                                                                .    DK011_A .    BioFT_H2_50                 
 *                                                                                                                                                                                 
 2020                                                                                                                                .    DK011_A .    EFT_20                      
 2025                                                                                                                                .    DK011_A .    EFT_25                      
