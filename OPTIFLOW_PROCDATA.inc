@@ -131,13 +131,13 @@ EMethanol_synthesis_40                                     0.265326633165829  1 
 EMethanol_synthesis_45                                     0.253266331658291  1               2045         30           7600                    
 EMethanol_synthesis_50                                     0.241206030150754  1               2050         30           7235                    
                                                                                                                                                 
-Methanol_Upgrade_20                                        0.0915570046861632 1               2020         30           3252                    
-Methanol_Upgrade_25                                        0.08976176930016   1               2025         30           3252                    
-Methanol_Upgrade_30                                        0.088001734608     1               2030         30           3252                    
-Methanol_Upgrade_35                                        0.0862762104       1               2035         30           3252                    
-Methanol_Upgrade_40                                        0.08458452         1               2040         30           3252                    
-Methanol_Upgrade_45                                        0.082926           1               2045         30           3252                    
-Methanol_Upgrade_50                                        0.0813             1               2050         30           3252                    
+Methanol_Upgrade_20                                        0.983773152701938  1               2020         30           24595                   
+Methanol_Upgrade_25                                        0.983773152701938  1               2025         30           24595                   
+Methanol_Upgrade_30                                        0.793365445727369  1               2030         30           19835                   
+Methanol_Upgrade_35                                        0.745763518983727  1               2035         30           18645                   
+Methanol_Upgrade_40                                        0.698161592240085  1               2040         30           17455                   
+Methanol_Upgrade_45                                        0.66642697441099   1               2045         30           16660                   
+Methanol_Upgrade_50                                        0.634692356581895  1               2050         30           15865                   
                                                                                                                                                 
 ***Ammonia                                                                                                                                      
 Ammonia_Synthesis_20                                       0.468572107626325  1               2020         30           14055                   
