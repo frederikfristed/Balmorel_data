@@ -171,13 +171,20 @@ $label NO_BIOGAS
 *2045                                                                                                                                .    DK011_A .    BioFT_H2_45                 
 *2050                                                                                                                                .    DK011_A .    BioFT_H2_50                 
 *                                                                                                                                                                                 
-2020                                                                                                                                .    DK011_A .    EFT_20                      
-2025                                                                                                                                .    DK011_A .    EFT_25                      
-2030                                                                                                                                .    DK011_A .    EFT_30                      
-2035                                                                                                                                .    DK011_A .    EFT_35                      
-2040                                                                                                                                .    DK011_A .    EFT_40                      
-2045                                                                                                                                .    DK011_A .    EFT_45                      
-2050                                                                                                                                .    DK011_A .    EFT_50                      
+2020                                                                                                                                .    DK011_A .    EFT_Avi_20                  
+2020                                                                                                                                .    DK011_A .    EFT_Mar_20                  
+2025                                                                                                                                .    DK011_A .    EFT_Avi_25                  
+2025                                                                                                                                .    DK011_A .    EFT_Mar_25                  
+2030                                                                                                                                .    DK011_A .    EFT_Avi_30                  
+2030                                                                                                                                .    DK011_A .    EFT_Mar_30                  
+2035                                                                                                                                .    DK011_A .    EFT_Avi_35                  
+2035                                                                                                                                .    DK011_A .    EFT_Mar_35                  
+2040                                                                                                                                .    DK011_A .    EFT_Avi_40                  
+2040                                                                                                                                .    DK011_A .    EFT_Mar_40                  
+2045                                                                                                                                .    DK011_A .    EFT_Avi_45                  
+2045                                                                                                                                .    DK011_A .    EFT_Mar_45                  
+2050                                                                                                                                .    DK011_A .    EFT_Avi_50                  
+2050                                                                                                                                .    DK011_A .    EFT_Mar_50                  
                                                                                                                                                                                   
 ***Ship capacities                                                                                                                                                                
                                                                                                                                                                                   

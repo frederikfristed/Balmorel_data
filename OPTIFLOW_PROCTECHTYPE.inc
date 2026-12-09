@@ -137,13 +137,20 @@ BioFT_H2_35                       .    BioFT_H2_Y
 BioFT_H2_40                       .    BioFT_H2_Y                  
 BioFT_H2_45                       .    BioFT_H2_Y                  
 BioFT_H2_50                       .    BioFT_H2_Y                  
-EFT_20                            .    EFT_Y                       
-EFT_25                            .    EFT_Y                       
-EFT_30                            .    EFT_Y                       
-EFT_35                            .    EFT_Y                       
-EFT_40                            .    EFT_Y                       
-EFT_45                            .    EFT_Y                       
-EFT_50                            .    EFT_Y                       
+EFT_Avi_20                        .    EFT_Avi_Y                   
+EFT_Mar_20                        .    EFT_Mar_Y                   
+EFT_Avi_25                        .    EFT_Avi_Y                   
+EFT_Mar_25                        .    EFT_Mar_Y                   
+EFT_Avi_30                        .    EFT_Avi_Y                   
+EFT_Mar_30                        .    EFT_Mar_Y                   
+EFT_Avi_35                        .    EFT_Avi_Y                   
+EFT_Mar_35                        .    EFT_Mar_Y                   
+EFT_Avi_40                        .    EFT_Avi_Y                   
+EFT_Mar_40                        .    EFT_Mar_Y                   
+EFT_Avi_45                        .    EFT_Avi_Y                   
+EFT_Mar_45                        .    EFT_Mar_Y                   
+EFT_Avi_50                        .    EFT_Avi_Y                   
+EFT_Mar_50                        .    EFT_Mar_Y                   
                                                                    
 *Ship capacities                                                   
                                                                    

@@ -169,13 +169,20 @@ SET  PROCKAPDATA(YYY,PROC,FLOW,IFLOWINOUT)    "Process data: capacity relative t
 2020                                                                                                            .    BioFT_H2_45                  .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
 2020                                                                                                            .    BioFT_H2_50                  .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
                                                                                                                                                                                                    
-2020                                                                                                            .    EFT_20                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
-2020                                                                                                            .    EFT_25                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
-2020                                                                                                            .    EFT_30                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
-2020                                                                                                            .    EFT_35                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
-2020                                                                                                            .    EFT_40                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
-2020                                                                                                            .    EFT_45                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
-2020                                                                                                            .    EFT_50                       .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_20                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_20                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_25                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_25                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_30                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_30                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_35                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_35                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_40                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_40                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_45                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_45                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Avi_50                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
+2020                                                                                                            .    EFT_Mar_50                   .    DROPIN_FLOW          .    IFLOWINOUT_OUT    
                                                                                                                                                                                                    
 ***Ship capacities                                                                                                                                                                                 
                                                                                                                                                                                                    
