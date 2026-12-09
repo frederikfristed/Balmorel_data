@@ -146,13 +146,20 @@ SET  PROCKAPDATA(YYY,PROC,FLOW,IFLOWINOUT)    "Process data: capacity relative t
 2020                                                                                                            .    Ammonia_Synthesis_50         .    AMMONIA_FLOW         .    IFLOWINOUT_OUT    
                                                                                                                                                                                                    
 ***Jet and oil products                                                                                                                                                                            
-2020                                                                                                            .    BioFT_20                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
-2020                                                                                                            .    BioFT_25                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
-2020                                                                                                            .    BioFT_30                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
-2020                                                                                                            .    BioFT_35                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
-2020                                                                                                            .    BioFT_40                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
-2020                                                                                                            .    BioFT_45                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
-2020                                                                                                            .    BioFT_50                     .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_20                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_20                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_25                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_25                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_30                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_30                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_35                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_35                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_40                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_40                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_45                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_45                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Avi_50                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
+2020                                                                                                            .    BioFT_Mar_50                 .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
                                                                                                                                                                                                    
 2020                                                                                                            .    BioFT_H2_20                  .    BIOMASS_FLOW         .    IFLOWINOUT_IN     
 2020                                                                                                            .    BioFT_H2_25                  .    BIOMASS_FLOW         .    IFLOWINOUT_IN     

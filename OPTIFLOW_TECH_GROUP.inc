@@ -19,7 +19,8 @@ Methanol_Biogas_Y
 EMethanol_Y                       
 Methanol_Upgrade_Y                
 Ammonia_Y                         
-BioFT_Y                           
+BioFT_Avi_Y                       
+BioFT_Mar_Y                       
 BioFT_H2_Y                        
 EFT_Y                             
 Ship_Capacity                     

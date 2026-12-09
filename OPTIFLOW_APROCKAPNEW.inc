@@ -148,13 +148,20 @@ $label NO_BIOGAS
 2045                                                                                                                                .    DK011_A .    Ammonia_Synthesis_45        
 2050                                                                                                                                .    DK011_A .    Ammonia_Synthesis_50        
 ***Jet and oil products                                                                                                                                                           
-2020                                                                                                                                .    DK011_A .    BioFT_20                    
-2025                                                                                                                                .    DK011_A .    BioFT_25                    
-2030                                                                                                                                .    DK011_A .    BioFT_30                    
-2035                                                                                                                                .    DK011_A .    BioFT_35                    
-2040                                                                                                                                .    DK011_A .    BioFT_40                    
-2045                                                                                                                                .    DK011_A .    BioFT_45                    
-2050                                                                                                                                .    DK011_A .    BioFT_50                    
+2020                                                                                                                                .    DK011_A .    BioFT_Avi_20                
+2020                                                                                                                                .    DK011_A .    BioFT_Mar_20                
+2025                                                                                                                                .    DK011_A .    BioFT_Avi_25                
+2025                                                                                                                                .    DK011_A .    BioFT_Mar_25                
+2030                                                                                                                                .    DK011_A .    BioFT_Avi_30                
+2030                                                                                                                                .    DK011_A .    BioFT_Mar_30                
+2035                                                                                                                                .    DK011_A .    BioFT_Avi_35                
+2035                                                                                                                                .    DK011_A .    BioFT_Mar_35                
+2040                                                                                                                                .    DK011_A .    BioFT_Avi_40                
+2040                                                                                                                                .    DK011_A .    BioFT_Mar_40                
+2045                                                                                                                                .    DK011_A .    BioFT_Avi_45                
+2045                                                                                                                                .    DK011_A .    BioFT_Mar_45                
+2050                                                                                                                                .    DK011_A .    BioFT_Avi_50                
+2050                                                                                                                                .    DK011_A .    BioFT_Mar_50                
 *                                                                                                                                                                                 
 2020                                                                                                                                .    DK011_A .    BioFT_H2_20                 
 2025                                                                                                                                .    DK011_A .    BioFT_H2_25                 
