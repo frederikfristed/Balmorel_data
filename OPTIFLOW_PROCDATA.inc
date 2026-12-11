@@ -191,50 +191,50 @@ EFT_Mar_50                                                 0.26585            1 
                                                                                                                                                 
 *Existing capacities                                                                                                                            
                                                                                                                                                 
-Diesel_Legacy_Existing                                     0                  1               2020         30           4200                    
-Diesel_Tanker_Existing                                     0                  1               2020         30           4100                    
-LNG_Tanker_Existing                                        0                  1               2020         30           12200                   
+Diesel_Legacy_Existing                                     0                  1               2020         30           6800                    
+Diesel_Tanker_Existing                                     0                  1               2020         30           5500                    
+LNG_Tanker_Existing                                        0                  1               2020         30           21800                   
                                                                                                                                                 
 *New capacities                                                                                                                                 
                                                                                                                                                 
-Diesel_ICE_Legacy                                          0.165658930743382  1               2020         30           4200                    
-Diesel_ICE_Tanker                                          0.163059575483671  1               2020         30           4100                    
-Diesel_ICE_Long                                            0.169119942150338  1               2020         30           4200                    
-Diesel_ICE_Medium                                          0.164              1               2020         30           4100                    
-Diesel_ICE_Short                                           0.18               1               2020         30           4500                    
-Diesel_OCC_Legacy                                          0.233145571613108  1               2020         30           8500                    
-Diesel_OCC_Tanker                                          0.230546216353396  1               2020         30           8400                    
-Diesel_OCC_Long                                            0.236606583020063  1               2020         30           8500                    
-Diesel_OCC_Medium                                          0.231486640869725  1               2020         30           8400                    
-Diesel_OCC_Short                                           0.247486640869725  1               2020         30           8800                    
-LNG_ICE_Tanker                                             0.272732599327274  1               2020         30           12200                   
-LNG_ICE_Long                                               0.335067799327274  1               2020         30           15000                   
-LNG_ICE_Medium                                             0.254017264866837  1               2020         30           11300                   
-LNG_ICE_Short                                              0.275680252858753  1               2020         30           12400                   
-LNG_OCC_Tanker                                             0.333280553998363  1               2020         30           16300                   
-LNG_OCC_Long                                               0.395615753998363  1               2020         30           19100                   
-LNG_OCC_Medium                                             0.314565219537926  1               2020         30           15400                   
-LNG_OCC_Short                                              0.336228207529842  1               2020         30           16500                   
-Methanol_ICE_Long                                          0.191134692621484  1               2020         30           4800                    
-Methanol_ICE_Medium                                        0.18               1               2020         30           4500                    
-Methanol_ICE_Short                                         0.198              1               2020         30           4900                    
-Methanol_FC_Long                                           0.523654838617333  1               2020         15           30900                   
-Methanol_FC_Medium                                         0.519294401252584  1               2020         15           31100                   
-Methanol_FC_Short                                          0.572311787727492  1               2020         15           34300                   
-Methanol_Retrofit_Legacy                                   0.137496912517007  1               2020         15           4500                    
-Methanol_Retrofit_Tanker                                   0.135339447651447  1               2020         15           4900                    
-Ammonia_ICE_Long                                           0.238187912283213  1               2020         30           10700                   
-Ammonia_ICE_Medium                                         0.21486144163221   1               2020         30           9700                    
-Ammonia_ICE_Short                                          0.235624563536801  1               2020         30           10600                   
-Ammonia_FC_Long                                            0.591647298241847  1               2020         15           35000                   
-Ammonia_FC_Medium                                          0.575232693000324  1               2020         15           34500                   
-Ammonia_FC_Short                                           0.633344647286197  1               2020         15           38000                   
-Ammonia_Retrofit_Tanker                                    0.135339447651447  1               2020         15           10700                   
-Hydrogen_ICE_Medium                                        0.258373806533504  1               2020         30           11500                   
-Hydrogen_ICE_Short                                         0.276835252858753  1               2020         30           12400                   
-Hydrogen_FC_Medium                                         0.388000074318983  1               2020         15           23000                   
-Hydrogen_FC_Short                                          0.419895971170881  1               2020         15           25100                   
-Electricity_Short                                          0.245933953400977  1               2020         15           7600                    
+Diesel_ICE_Legacy                                          0.272519149056778  1               2020         30           6800                    
+Diesel_ICE_Tanker                                          0.219283508023347  1               2020         30           5500                    
+Diesel_ICE_Long                                            0.241516078333277  1               2020         30           6100                    
+Diesel_ICE_Medium                                          0.319643212320488  1               2020         30           8000                    
+Diesel_ICE_Short                                           0.58791197197869   1               2020         30           14700                   
+Diesel_OCC_Legacy                                          0.340005789926503  1               2020         30           11100                   
+Diesel_OCC_Tanker                                          0.286770148893072  1               2020         30           9800                    
+Diesel_OCC_Long                                            0.309002719203002  1               2020         30           10400                   
+Diesel_OCC_Medium                                          0.387129853190213  1               2020         30           12300                   
+Diesel_OCC_Short                                           0.655398612848415  1               2020         30           19000                   
+LNG_ICE_Tanker                                             0.484424779208309  1               2020         25.3         21800                   
+LNG_ICE_Long                                               0.536183073230483  1               2020         25.2         24000                   
+LNG_ICE_Medium                                             0.520781009424225  1               2020         28.8         23300                   
+LNG_ICE_Short                                              0.902199239341695  1               2020         29.8         40400                   
+LNG_OCC_Tanker                                             0.544972733879397  1               2020         25.7         25900                   
+LNG_OCC_Long                                               0.596731027901572  1               2020         25.6         28100                   
+LNG_OCC_Medium                                             0.581328964095314  1               2020         29           27400                   
+LNG_OCC_Short                                              0.962747194012784  1               2020         29.9         44500                   
+Methanol_ICE_Long                                          0.280680504848569  1               2020         30           7000                    
+Methanol_ICE_Medium                                        0.354089439591022  1               2020         30           8800                    
+Methanol_ICE_Short                                         0.645974119595496  1               2020         30           16100                   
+Methanol_FC_Long                                           0.735217672615665  1               2020         15.3         43100                   
+Methanol_FC_Medium                                         1.00783767834171   1               2020         15           60200                   
+Methanol_FC_Short                                          1.863842265094     1               2020         15           111600                  
+Methanol_Retrofit_Legacy                                   0.226190893717125  1               2020         15           7600                    
+Methanol_Retrofit_Tanker                                   0.182005311659378  1               2020         15           6300                    
+Ammonia_ICE_Long                                           0.360221226207238  1               2020         28.9         16200                   
+Ammonia_ICE_Medium                                         0.426189882362722  1               2020         29.8         19100                   
+Ammonia_ICE_Short                                          0.768879279673986  1               2020         30           34500                   
+Ammonia_FC_Long                                            0.837686932435945  1               2020         15.4         49400                   
+Ammonia_FC_Medium                                          1.1199396209015    1               2020         15.1         67000                   
+Ammonia_FC_Short                                           2.0631572722061    1               2020         15           123700                  
+Ammonia_Retrofit_Tanker                                    0.182005311659378  1               2020         15           14700                   
+Hydrogen_ICE_Medium                                        0.560967169053899  1               2020         27.9         25100                   
+Hydrogen_ICE_Short                                         0.911655340688228  1               2020         29.7         40800                   
+Hydrogen_FC_Medium                                         0.796770481322027  1               2020         15.3         46700                   
+Hydrogen_FC_Short                                          1.37401456360662   1               2020         15           82000                   
+Electricity_Short                                          1.72370400707083   1               2020         17.1         25800                   
 ;                                                                                                                                               
                                                                                                                                                 
 PROCDATA(PROC,'PROCINVCOST')=PROCDATA(PROC,'PROCINVCOST');                                                                                      
