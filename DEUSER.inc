@@ -4,6 +4,7 @@ RESE
 PII                                                                                                                                      
 OTHER                                                                                                                                    
 DATACENTER                                                                                                                               
+SHORE                                                                                                                                    
                                                                                                                                          
 /;                                                                                                                                       
                                                                                                                                          
