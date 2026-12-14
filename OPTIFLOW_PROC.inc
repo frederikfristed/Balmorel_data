@@ -24,6 +24,7 @@ Ammonia_Synthesis_45
 Ammonia_Synthesis_50                        
 Ammonia_Y                                   
 Aviation_Buffer                             
+Synthetic_Jet_Buffer                        
 Aviation_Fuel                               
 BioDiesel_Sum                               
 BioFT_Avi_20                                

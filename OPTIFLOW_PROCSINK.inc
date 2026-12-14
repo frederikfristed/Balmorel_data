@@ -13,6 +13,7 @@ Shipping_Buffer_Tanker
 Shipping_Buffer_Short                              
 Road_Buffer                                        
 Aviation_Buffer                                    
+Synthetic_Jet_Buffer                               
                                                    
 Fuel_Price_Raw                                     
 Fuel_Price_Long                                    
