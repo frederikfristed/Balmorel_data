@@ -53,21 +53,21 @@ SET  PROCKAPDATA(YYY,PROC,FLOW,IFLOWINOUT)    "Process data: capacity relative t
 2020                                                                                                            .    Digestion_Tank_Straw_50      .    BIOMASS_FLOW_STRAW   .    IFLOWINOUT_IN     
                                                                                                                                                                                                    
 ***Biogas technologies                                                                                                                                                                             
-2020                                                                                                            .    Methanation_20               .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Methanation_25               .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Methanation_30               .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Methanation_35               .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Methanation_40               .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Methanation_45               .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Methanation_50               .    SNG_FLOW             .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanation_20               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanation_25               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanation_30               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanation_35               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanation_40               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanation_45               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanation_50               .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
                                                                                                                                                                                                    
-2020                                                                                                            .    Biogas_Upgrading_20          .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Biogas_Upgrading_25          .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Biogas_Upgrading_30          .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Biogas_Upgrading_35          .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Biogas_Upgrading_40          .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Biogas_Upgrading_45          .    SNG_FLOW             .    IFLOWINOUT_OUT    
-2020                                                                                                            .    Biogas_Upgrading_50          .    SNG_FLOW             .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Biogas_Upgrading_20          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Biogas_Upgrading_25          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Biogas_Upgrading_30          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Biogas_Upgrading_35          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Biogas_Upgrading_40          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Biogas_Upgrading_45          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
+2020                                                                                                            .    Biogas_Upgrading_50          .    BIOGAS_FLOW          .    IFLOWINOUT_IN     
                                                                                                                                                                                                    
 2020                                                                                                            .    Biogas_Liquefaction_20       .    LBG_FLOW             .    IFLOWINOUT_OUT    
 2020                                                                                                            .    Biogas_Liquefaction_25       .    LBG_FLOW             .    IFLOWINOUT_OUT    
@@ -104,13 +104,13 @@ SET  PROCKAPDATA(YYY,PROC,FLOW,IFLOWINOUT)    "Process data: capacity relative t
 2020                                                                                                            .    Hydrogen_Liquefaction_50     .    HYDROGEN_FLOW        .    IFLOWINOUT_OUT    
                                                                                                                                                                                                    
 ***Methanol                                                                                                                                                                                        
-2020                                                                                                            .    Methanol_synthesis_TG_20     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_25     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_30     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_35     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_40     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_45     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_50     .    BIOSYNGAS_FLOW       .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanol_synthesis_TG_20     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_25     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_30     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_35     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_40     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_45     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_50     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
                                                                                                                                                                                                    
 2020                                                                                                            .    Methanol_synthesis_biogas_20 .    METHANOL_FLOW_BIOGAS .    IFLOWINOUT_OUT    
 2020                                                                                                            .    Methanol_synthesis_biogas_25 .    METHANOL_FLOW_BIOGAS .    IFLOWINOUT_OUT    
