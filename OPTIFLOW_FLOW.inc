@@ -55,6 +55,7 @@ SHIPPING_MEDIUM_FLOW
 SHIPPING_SHORT_FLOW            
 SHIPPING_TANKER_FLOW           
 SNG_FLOW                       
+SYNJET_FLOW                    
 VIRTUAL_FLOW                   
 GHGEMISSION_nonbio             
 GHGEMISSION_bio                
