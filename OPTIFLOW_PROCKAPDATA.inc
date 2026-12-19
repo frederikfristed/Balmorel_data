@@ -102,13 +102,13 @@ $label NO_OCC_MDO
 2020                                                                                                            .    TG_50                        .    BIOMASS_FLOW        .    IFLOWINOUT_IN     
                                                                                                                                                                                                   
 ***Methanol                                                                                                                                                                                       
-2020                                                                                                            .    Methanol_synthesis_TG_20     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_25     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_30     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_35     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_40     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_45     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
-2020                                                                                                            .    Methanol_synthesis_TG_50     .    BIOSYNGAS_FLOW      .    IFLOWINOUT_IN     
+2020                                                                                                            .    Methanol_synthesis_TG_20     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_25     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_30     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_35     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_40     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_45     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
+2020                                                                                                            .    Methanol_synthesis_TG_50     .    METHANOL_FLOW_TG     .    IFLOWINOUT_OUT    
                                                                                                                                                                                                   
 2020                                                                                                            .    Methanol_synthesis_biogas_20 .    METHANOL_FLOW_BIOGAS       .    IFLOWINOUT_OUT    
 2020                                                                                                            .    Methanol_synthesis_biogas_25 .    METHANOL_FLOW_BIOGAS       .    IFLOWINOUT_OUT    
