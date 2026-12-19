@@ -23,5 +23,6 @@ Ammonia_Y
 BioFT_Avi_Y                       
 BioFT_Mar_Y                       
 BioFT_H2_Y                        
-EFT_Y                             
+EFT_Avi_Y                         
+EFT_Mar_Y                         
 /;                                
