@@ -168,13 +168,13 @@ $label NO_BIOGAS
 2050                                                                                                                                .    DK1_Large .    BioFT_Avi_50                
 2050                                                                                                                                .    DK1_Large .    BioFT_Mar_50                
 *                                                                                                                                                                  
-2020                                                                                                               .    DK1_Large .    BioFT_H2_20                 
-2025                                                                                                               .    DK1_Large .    BioFT_H2_25                 
-2030                                                                                                               .    DK1_Large .    BioFT_H2_30                 
-2035                                                                                                               .    DK1_Large .    BioFT_H2_35                 
-2040                                                                                                               .    DK1_Large .    BioFT_H2_40                 
-2045                                                                                                               .    DK1_Large .    BioFT_H2_45                 
-2050                                                                                                               .    DK1_Large .    BioFT_H2_50                 
+*2020                                                                                                                                .    DK1_Large .    BioFT_H2_20                 
+*2025                                                                                                                                .    DK1_Large .    BioFT_H2_25                 
+*2030                                                                                                                                .    DK1_Large .    BioFT_H2_30                 
+*2035                                                                                                                                .    DK1_Large .    BioFT_H2_35                 
+*2040                                                                                                                                .    DK1_Large .    BioFT_H2_40                 
+*2045                                                                                                                                .    DK1_Large .    BioFT_H2_45                 
+*2050                                                                                                                                .    DK1_Large .    BioFT_H2_50                 
 *                                                                                                                                                                  
 2020                                                                                                               .    DK1_Large .    EFT_20                      
 2025                                                                                                               .    DK1_Large .    EFT_25                      
