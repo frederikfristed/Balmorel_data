@@ -153,13 +153,20 @@ $label NO_BIOGAS
 2045                                                                                                               .    DK1_Large .    Ammonia_Synthesis_45        
 2050                                                                                                               .    DK1_Large .    Ammonia_Synthesis_50        
 ***Jet and oil products                                                                                                                                            
-2020                                                                                                               .    DK1_Large .    BioFT_20                    
-2025                                                                                                               .    DK1_Large .    BioFT_25                    
-2030                                                                                                               .    DK1_Large .    BioFT_30                    
-2035                                                                                                               .    DK1_Large .    BioFT_35                    
-2040                                                                                                               .    DK1_Large .    BioFT_40                    
-2045                                                                                                               .    DK1_Large .    BioFT_45                    
-2050                                                                                                               .    DK1_Large .    BioFT_50                    
+2020                                                                                                                                .    DK1_Large .    BioFT_Avi_20                
+2020                                                                                                                                .    DK1_Large .    BioFT_Mar_20                
+2025                                                                                                                                .    DK1_Large .    BioFT_Avi_25                
+2025                                                                                                                                .    DK1_Large .    BioFT_Mar_25                
+2030                                                                                                                                .    DK1_Large .    BioFT_Avi_30                
+2030                                                                                                                                .    DK1_Large .    BioFT_Mar_30                
+2035                                                                                                                                .    DK1_Large .    BioFT_Avi_35                
+2035                                                                                                                                .    DK1_Large .    BioFT_Mar_35                
+2040                                                                                                                                .    DK1_Large .    BioFT_Avi_40                
+2040                                                                                                                                .    DK1_Large .    BioFT_Mar_40                
+2045                                                                                                                                .    DK1_Large .    BioFT_Avi_45                
+2045                                                                                                                                .    DK1_Large .    BioFT_Mar_45                
+2050                                                                                                                                .    DK1_Large .    BioFT_Avi_50                
+2050                                                                                                                                .    DK1_Large .    BioFT_Mar_50                
 *                                                                                                                                                                  
 2020                                                                                                               .    DK1_Large .    BioFT_H2_20                 
 2025                                                                                                               .    DK1_Large .    BioFT_H2_25                 
