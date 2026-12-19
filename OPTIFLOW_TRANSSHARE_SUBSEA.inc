@@ -60,3 +60,7 @@ OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','UK_Offshore','NL_A') = 1;
 OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','UK_Offshore','BE_A') = 1;
 OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NL_A','NL_Offshore') = 1;
 OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NL_Offshore','NL_A') = 1;
+OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DE4-N_A','DE4-N_Offshore') = 1;
+OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DE4-N_Offshore','DE4-N_A') = 1;
+OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','PL_A','PL_Offshore') = 1;
+OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','PL_Offshore','PL_A') = 1;
