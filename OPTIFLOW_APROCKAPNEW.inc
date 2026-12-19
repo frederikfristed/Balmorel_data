@@ -137,13 +137,13 @@ $label NO_BIOGAS
 2045                                                                                                               .    DK1_Large .    EMethanol_synthesis_45      
 2050                                                                                                               .    DK1_Large .    EMethanol_synthesis_50      
 *                                                                                                                                                                  
-*2020                                                                                                              .    DK1_Large .    Methanol_Upgrade_20         
-*2025                                                                                                              .    DK1_Large .    Methanol_Upgrade_25         
-*2030                                                                                                              .    DK1_Large .    Methanol_Upgrade_30         
-*2035                                                                                                              .    DK1_Large .    Methanol_Upgrade_35         
-*2040                                                                                                              .    DK1_Large .    Methanol_Upgrade_40         
-*2045                                                                                                              .    DK1_Large .    Methanol_Upgrade_45         
-*2050                                                                                                              .    DK1_Large .    Methanol_Upgrade_50         
+2020                                                                                                                               .    DK1_Large .    Methanol_Upgrade_20         
+2025                                                                                                                               .    DK1_Large .    Methanol_Upgrade_25         
+2030                                                                                                                               .    DK1_Large .    Methanol_Upgrade_30         
+2035                                                                                                                               .    DK1_Large .    Methanol_Upgrade_35         
+2040                                                                                                                               .    DK1_Large .    Methanol_Upgrade_40         
+2045                                                                                                                               .    DK1_Large .    Methanol_Upgrade_45         
+2050                                                                                                                               .    DK1_Large .    Methanol_Upgrade_50         
 ***Ammonia                                                                                                                                                         
 2020                                                                                                               .    DK1_Large .    Ammonia_Synthesis_20        
 2025                                                                                                               .    DK1_Large .    Ammonia_Synthesis_25        
