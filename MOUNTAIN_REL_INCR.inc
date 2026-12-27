@@ -1,3 +1,3 @@
-SCALAR MOUNTAIN_REL_INCR  'Increase in PROCINVCOST for the mountaineous share of a transport pipeline (relative increase from base)';
-                                                                                                                                     
-MOUNTAIN_REL_INCR=1.25;                                                                                                               
+* Source: as in Navigating maritime transition pathways (JRC136709; IEAGHG 2010/13)
+SCALAR MOUNTAIN_REL_INCR 'Cost of a mountain km relative to a flat km, all carriers';
+MOUNTAIN_REL_INCR=1.25;

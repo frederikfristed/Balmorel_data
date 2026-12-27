@@ -1,66 +1,120 @@
-*Underwater-length share matrix for CO2 pipelines
-TABLE   OPTIFLOW_TRANSSHARE_SUBSEA(PROC,IAAAE,IAAAI)
-                                        AT_A      BE_A      CH_A   DE4-E_A   DE4-N_A   DE4-S_A   DE4-W_A  DK1_Large  DK2_Large      EE_A  ES_A      FR_A      FinA      IE_A      IT_A      LT_A      LV_A      NL_A        NO1_A1        NO2_A1        NO3_A1    NO4_A1        NO5_A1      PL_A  PT_A      SE1A          SE2A      SE3A      SE4A      UK_A
-                                                                                                                                                                                                                                                                                                                                                            
-Transport_Pipeline_CO2 . AT_A       0.000000  0.000000  0.002222  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.452106  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . BE_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.001435   0.000000   0.000000  0.000000   0.0  0.001048  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.255375
-Transport_Pipeline_CO2 . CH_A       0.002222  0.000000  0.000000  0.000000  0.000000  0.004876  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . DE4-E_A    0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.226987  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000593   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . DE4-N_A    0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.016517   0.120024   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . DE4-S_A    0.000000  0.000000  0.004876  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . DE4-W_A    0.000000  0.001435  0.000000  0.000000  0.016517  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.050911  0.000000  0.000000  0.000000  0.000000  0.000000  0.004981  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . DK1_Large  0.000000  0.000000  0.000000  0.000000  0.120024  0.000000  0.000000   0.000000   0.279664  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.517010  4.541893e-01  4.236564e-01  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . DK2_Large  0.000000  0.000000  0.000000  0.226987  0.000000  0.000000  0.000000   0.279664   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.160748  0.092376  0.728660
-Transport_Pipeline_CO2 . EE_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.125824  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.446286  0.624187  0.000000
-Transport_Pipeline_CO2 . ES_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . FR_A       0.000000  0.001048  0.000000  0.000000  0.000000  0.000000  0.050911   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.334246  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.138409
-Transport_Pipeline_CO2 . FinA       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.125824   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.188876  0.000000e+00  0.000000   0.0  0.377801  2.772673e-01  0.350717  0.229366  0.000000
-Transport_Pipeline_CO2 . IE_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.334246  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.534934
-Transport_Pipeline_CO2 . IT_A       0.452106  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . LT_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.002267  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.053736   0.0  0.000000  0.000000e+00  0.465993  0.504126  0.000000
-Transport_Pipeline_CO2 . LV_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.002267  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.590359  0.450860  0.000000
-Transport_Pipeline_CO2 . NL_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.004981   0.517010   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.545309
-Transport_Pipeline_CO2 . NO1_A1     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.454189   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  5.002013e-09  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.001306  0.000000  0.000000
-Transport_Pipeline_CO2 . NO2_A1     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.423656   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  5.002013e-09  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  7.051065e-10  0.000000  0.000000  0.713993
-Transport_Pipeline_CO2 . NO3_A1     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.073469  1.140488e-12  0.000000   0.0  0.000000  7.062095e-04  0.000000  0.000000  0.604411
-Transport_Pipeline_CO2 . NO4_A1     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.188876  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  7.346878e-02  0.000000  4.018517e-02  0.000000   0.0  0.000000  1.133202e-04  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . NO5_A1     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  1.140488e-12  0.040185  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . PL_A       0.000000  0.000000  0.000000  0.000593  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.053736  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.345665  0.000000
-Transport_Pipeline_CO2 . PT_A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . SE1A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.377801  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . SE2A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.000000  0.000000   0.0  0.000000  0.277267  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000e+00  7.051065e-10  7.062095e-04  0.000113  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . SE3A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.160748  0.446286   0.0  0.000000  0.350717  0.000000  0.000000  0.465993  0.590359  0.000000  1.306027e-03  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . SE4A       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.092376  0.624187   0.0  0.000000  0.229366  0.000000  0.000000  0.504126  0.450860  0.000000  0.000000e+00  0.000000e+00  0.000000e+00  0.000000  0.000000e+00  0.345665   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-Transport_Pipeline_CO2 . UK_A       0.000000  0.255375  0.000000  0.000000  0.000000  0.000000  0.000000   0.000000   0.728660  0.000000   0.0  0.138409  0.000000  0.534934  0.000000  0.000000  0.000000  0.545309  0.000000e+00  7.139934e-01  6.044107e-01  0.000000  0.000000e+00  0.000000   0.0  0.000000  0.000000e+00  0.000000  0.000000  0.000000
-;
+* Share of the straight line
+* between region centroids; the same shares for electricity, hydrogen and CO2.
+PARAMETER OPTIFLOW_TRANSSHARE_SUBSEA(PROC,IAAAE,IAAAI) 'Share of CO2 pipeline length over sea'
 
-* Onshore<->offshore CO2 pipeline links are fully subsea (as nordic-maritime-fuels 4692fe4). Both directions,
-* since low-reg links are two-way and book half the cost per direction.
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DK1_Large','DK1_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DK1_Offshore','DK1_Large') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DK2_Large','DK2_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DK2_Offshore','DK2_Large') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NO2_A1','NO2_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NO2_Offshore','NO2_A1') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NO5_A1','NO5_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NO5_Offshore','NO5_A1') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','IT_A','IT_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','IT_Offshore','IT_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','LV_A','LV_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','LV_Offshore','LV_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','IE_A','IE_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','IE_Offshore','IE_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','PT_A','PT_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','PT_Offshore','PT_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','UK_A','UK_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','UK_Offshore','UK_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NL_A','UK_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','BE_A','UK_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','UK_Offshore','NL_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','UK_Offshore','BE_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NL_A','NL_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','NL_Offshore','NL_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DE4-N_A','DE4-N_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','DE4-N_Offshore','DE4-N_A') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','PL_A','PL_Offshore') = 1;
-OPTIFLOW_TRANSSHARE_SUBSEA('Transport_Pipeline_CO2','PL_Offshore','PL_A') = 1;
+/
+Transport_Pipeline_CO2 . AT_A . CH_A  0.0022
+Transport_Pipeline_CO2 . AT_A . IT_A  0.3563
+Transport_Pipeline_CO2 . BE_A . DE4-W_A  0.0014
+Transport_Pipeline_CO2 . BE_A . FR_A  0.0026
+Transport_Pipeline_CO2 . BE_A . UK_A  0.2307
+Transport_Pipeline_CO2 . CH_A . AT_A  0.0022
+Transport_Pipeline_CO2 . CH_A . DE4-S_A  0.0049
+Transport_Pipeline_CO2 . DE4-E_A . DK2_Large  0.2111
+Transport_Pipeline_CO2 . DE4-E_A . PL_A  0.0006
+Transport_Pipeline_CO2 . DE4-N_A . DE4-W_A  0.0165
+Transport_Pipeline_CO2 . DE4-N_A . DK1_Large  0.1426
+Transport_Pipeline_CO2 . DE4-S_A . CH_A  0.0049
+Transport_Pipeline_CO2 . DE4-W_A . BE_A  0.0014
+Transport_Pipeline_CO2 . DE4-W_A . DE4-N_A  0.0165
+Transport_Pipeline_CO2 . DE4-W_A . FR_A  0.0041
+Transport_Pipeline_CO2 . DK1_Large . DE4-N_A  0.1426
+Transport_Pipeline_CO2 . DK1_Large . DK2_Large  0.2907
+Transport_Pipeline_CO2 . DK1_Large . NL_A  0.4844
+Transport_Pipeline_CO2 . DK1_Large . NO1_A1  0.3604
+Transport_Pipeline_CO2 . DK1_Large . NO2_A1  0.4048
+Transport_Pipeline_CO2 . DK2_Large . DE4-E_A  0.2111
+Transport_Pipeline_CO2 . DK2_Large . DK1_Large  0.2907
+Transport_Pipeline_CO2 . DK2_Large . SE3A  0.1097
+Transport_Pipeline_CO2 . DK2_Large . SE4A  0.1607
+Transport_Pipeline_CO2 . DK2_Large . UK_A  0.6487
+Transport_Pipeline_CO2 . EE_A . FinA  0.1302
+Transport_Pipeline_CO2 . EE_A . SE3A  0.4160
+Transport_Pipeline_CO2 . EE_A . SE4A  0.5635
+Transport_Pipeline_CO2 . FR_A . BE_A  0.0026
+Transport_Pipeline_CO2 . FR_A . DE4-W_A  0.0041
+Transport_Pipeline_CO2 . FR_A . IE_A  0.3277
+Transport_Pipeline_CO2 . FR_A . IT_A  0.1886
+Transport_Pipeline_CO2 . FR_A . UK_A  0.1359
+Transport_Pipeline_CO2 . FinA . EE_A  0.1302
+Transport_Pipeline_CO2 . FinA . NO4_A1  0.1890
+Transport_Pipeline_CO2 . FinA . SE1A  0.3760
+Transport_Pipeline_CO2 . FinA . SE2A  0.2762
+Transport_Pipeline_CO2 . FinA . SE3A  0.3513
+Transport_Pipeline_CO2 . FinA . SE4A  0.2294
+Transport_Pipeline_CO2 . IE_A . FR_A  0.3277
+Transport_Pipeline_CO2 . IE_A . UK_A  0.5990
+Transport_Pipeline_CO2 . IT_A . AT_A  0.3563
+Transport_Pipeline_CO2 . IT_A . FR_A  0.1886
+Transport_Pipeline_CO2 . LT_A . LV_A  0.0025
+Transport_Pipeline_CO2 . LT_A . SE3A  0.4653
+Transport_Pipeline_CO2 . LT_A . SE4A  0.5044
+Transport_Pipeline_CO2 . LV_A . LT_A  0.0025
+Transport_Pipeline_CO2 . LV_A . SE3A  0.5903
+Transport_Pipeline_CO2 . LV_A . SE4A  0.4509
+Transport_Pipeline_CO2 . NL_A . DK1_Large  0.4844
+Transport_Pipeline_CO2 . NL_A . UK_A  0.5390
+Transport_Pipeline_CO2 . NO1_A1 . DK1_Large  0.3604
+Transport_Pipeline_CO2 . NO1_A1 . SE3A  0.0013
+Transport_Pipeline_CO2 . NO2_A1 . DK1_Large  0.4048
+Transport_Pipeline_CO2 . NO2_A1 . UK_A  0.6940
+Transport_Pipeline_CO2 . NO3_A1 . NO4_A1  0.0717
+Transport_Pipeline_CO2 . NO3_A1 . SE2A  0.0007
+Transport_Pipeline_CO2 . NO3_A1 . UK_A  0.6019
+Transport_Pipeline_CO2 . NO4_A1 . FinA  0.1890
+Transport_Pipeline_CO2 . NO4_A1 . NO3_A1  0.0717
+Transport_Pipeline_CO2 . NO4_A1 . NO5_A1  0.0386
+Transport_Pipeline_CO2 . NO5_A1 . NO4_A1  0.0386
+Transport_Pipeline_CO2 . PL_A . DE4-E_A  0.0006
+Transport_Pipeline_CO2 . PL_A . SE4A  0.3457
+Transport_Pipeline_CO2 . SE1A . FinA  0.3760
+Transport_Pipeline_CO2 . SE2A . FinA  0.2762
+Transport_Pipeline_CO2 . SE2A . NO3_A1  0.0007
+Transport_Pipeline_CO2 . SE3A . DK2_Large  0.1097
+Transport_Pipeline_CO2 . SE3A . EE_A  0.4160
+Transport_Pipeline_CO2 . SE3A . FinA  0.3513
+Transport_Pipeline_CO2 . SE3A . LT_A  0.4653
+Transport_Pipeline_CO2 . SE3A . LV_A  0.5903
+Transport_Pipeline_CO2 . SE3A . NO1_A1  0.0013
+Transport_Pipeline_CO2 . SE4A . DK2_Large  0.1607
+Transport_Pipeline_CO2 . SE4A . EE_A  0.5635
+Transport_Pipeline_CO2 . SE4A . FinA  0.2294
+Transport_Pipeline_CO2 . SE4A . LT_A  0.5044
+Transport_Pipeline_CO2 . SE4A . LV_A  0.4509
+Transport_Pipeline_CO2 . SE4A . PL_A  0.3457
+Transport_Pipeline_CO2 . UK_A . BE_A  0.2307
+Transport_Pipeline_CO2 . UK_A . DK2_Large  0.6487
+Transport_Pipeline_CO2 . UK_A . FR_A  0.1359
+Transport_Pipeline_CO2 . UK_A . IE_A  0.5990
+Transport_Pipeline_CO2 . UK_A . NL_A  0.5390
+Transport_Pipeline_CO2 . UK_A . NO2_A1  0.6940
+Transport_Pipeline_CO2 . UK_A . NO3_A1  0.6019
+Transport_Pipeline_CO2 . BE_A . UK_Offshore  1.0000
+Transport_Pipeline_CO2 . DE4-N_A . DE4-N_Offshore  1.0000
+Transport_Pipeline_CO2 . DE4-N_Offshore . DE4-N_A  1.0000
+Transport_Pipeline_CO2 . DK1_Large . DK1_Offshore  1.0000
+Transport_Pipeline_CO2 . DK1_Offshore . DK1_Large  1.0000
+Transport_Pipeline_CO2 . DK2_Large . DK2_Offshore  1.0000
+Transport_Pipeline_CO2 . DK2_Offshore . DK2_Large  1.0000
+Transport_Pipeline_CO2 . IE_A . IE_Offshore  1.0000
+Transport_Pipeline_CO2 . IE_Offshore . IE_A  1.0000
+Transport_Pipeline_CO2 . IT_A . IT_Offshore  1.0000
+Transport_Pipeline_CO2 . IT_Offshore . IT_A  1.0000
+Transport_Pipeline_CO2 . LV_A . LV_Offshore  1.0000
+Transport_Pipeline_CO2 . LV_Offshore . LV_A  1.0000
+Transport_Pipeline_CO2 . NL_A . NL_Offshore  1.0000
+Transport_Pipeline_CO2 . NL_A . UK_Offshore  1.0000
+Transport_Pipeline_CO2 . NL_Offshore . NL_A  1.0000
+Transport_Pipeline_CO2 . NO2_A1 . NO2_Offshore  1.0000
+Transport_Pipeline_CO2 . NO2_Offshore . NO2_A1  1.0000
+Transport_Pipeline_CO2 . NO5_A1 . NO5_Offshore  1.0000
+Transport_Pipeline_CO2 . NO5_Offshore . NO5_A1  1.0000
+Transport_Pipeline_CO2 . PL_A . PL_Offshore  1.0000
+Transport_Pipeline_CO2 . PL_Offshore . PL_A  1.0000
+Transport_Pipeline_CO2 . PT_A . PT_Offshore  1.0000
+Transport_Pipeline_CO2 . PT_Offshore . PT_A  1.0000
+Transport_Pipeline_CO2 . UK_A . UK_Offshore  1.0000
+Transport_Pipeline_CO2 . UK_Offshore . BE_A  1.0000
+Transport_Pipeline_CO2 . UK_Offshore . NL_A  1.0000
+Transport_Pipeline_CO2 . UK_Offshore . UK_A  1.0000
+/;
