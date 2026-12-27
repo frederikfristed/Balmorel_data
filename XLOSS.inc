@@ -77,4 +77,37 @@ CY                                                                              
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
 * Then fill in the values not entered in the table assuming symmetry:                                                                                                                                                                                                                                                                                                                                                                                                                                                      
-*LOOP( (IRRRE,IRRRI)$(ORD(IRRRE) GT ORD(IRRRI)),  XLOSS(IRRRE,IRRRI)=XLOSS(IRRRI,IRRRE););                                                                                                                                                                                                                                                                                                                                                                                                                                 
+*LOOP( (IRRRE,IRRRI)$(ORD(IRRRE) GT ORD(IRRRI)),  XLOSS(IRRRE,IRRRI)=XLOSS(IRRRI,IRRRE););
+
+* Corridors without a value in the table: 0.7 % per 100 km (AC) and 0.3 % per 100 km (HVDC), the rates
+* of the table, times the corridor length in XDIST.
+XLOSS('BE','DK1') = 0.003*688.0/100;
+XLOSS('DK1','BE') = 0.003*688.0/100;
+XLOSS('DE4-E','EE') = 0.003*1091.0/100;
+XLOSS('EE','DE4-E') = 0.003*1091.0/100;
+XLOSS('DE4-E','FIN') = 0.003*1554.0/100;
+XLOSS('FIN','DE4-E') = 0.003*1554.0/100;
+XLOSS('DE4-N','DE4-S') = 0.007*577.0/100;
+XLOSS('DE4-S','DE4-N') = 0.007*577.0/100;
+XLOSS('DE4-N','UK') = 0.003*824.0/100;
+XLOSS('UK','DE4-N') = 0.003*824.0/100;
+XLOSS('DE4-S','GR') = 0.003*1500.8/100;
+XLOSS('GR','DE4-S') = 0.003*1500.8/100;
+XLOSS('DE4-S','LU') = 0.007*308.5/100;
+XLOSS('LU','DE4-S') = 0.007*308.5/100;
+XLOSS('DE4-W','UK') = 0.003*793.9/100;
+XLOSS('UK','DE4-W') = 0.003*793.9/100;
+XLOSS('ES','IT') = 0.003*1336.0/100;
+XLOSS('IT','ES') = 0.003*1336.0/100;
+XLOSS('FR','IE') = 0.003*1057.0/100;
+XLOSS('IE','FR') = 0.003*1057.0/100;
+XLOSS('HR','ME') = 0.007*339.8/100;
+XLOSS('ME','HR') = 0.007*339.8/100;
+XLOSS('NL','NO2') = 0.003*783.0/100;
+XLOSS('NO2','NL') = 0.003*783.0/100;
+XLOSS('NO1','SE2') = 0.007*403.0/100;
+XLOSS('SE2','NO1') = 0.007*403.0/100;
+XLOSS('NO3','SE3') = 0.007*470.0/100;
+XLOSS('SE3','NO3') = 0.007*470.0/100;
+XLOSS('RO','SK') = 0.007*522.4/100;
+XLOSS('SK','RO') = 0.007*522.4/100;

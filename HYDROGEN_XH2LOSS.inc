@@ -118,6 +118,44 @@ $LABEL NO_OFFSHOREGRID
 
 *IK
 XH2LOSS('IT','GR')=0;  
-XH2LOSS('GR','IT')=0; 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+XH2LOSS('GR','IT')=0;
+
+* Corridors without a value above: 0.22 % per 100 km (DEA), times the corridor length in XDIST.
+XH2LOSS('BE','DK1') = 0.0022*688.0/100;
+XH2LOSS('DK1','BE') = 0.0022*688.0/100;
+XH2LOSS('CY','GR') = 0.0022*1003.7/100;
+XH2LOSS('GR','CY') = 0.0022*1003.7/100;
+XH2LOSS('DE4-E','EE') = 0.0022*1091.0/100;
+XH2LOSS('EE','DE4-E') = 0.0022*1091.0/100;
+XH2LOSS('DE4-E','FIN') = 0.0022*1554.0/100;
+XH2LOSS('FIN','DE4-E') = 0.0022*1554.0/100;
+XH2LOSS('DE4-N','DE4-S') = 0.0022*577.0/100;
+XH2LOSS('DE4-S','DE4-N') = 0.0022*577.0/100;
+XH2LOSS('DE4-N','UK') = 0.0022*824.0/100;
+XH2LOSS('UK','DE4-N') = 0.0022*824.0/100;
+XH2LOSS('DE4-S','GR') = 0.0022*1500.8/100;
+XH2LOSS('GR','DE4-S') = 0.0022*1500.8/100;
+XH2LOSS('DE4-W','UK') = 0.0022*793.9/100;
+XH2LOSS('UK','DE4-W') = 0.0022*793.9/100;
+XH2LOSS('ES','IT') = 0.0022*1336.0/100;
+XH2LOSS('IT','ES') = 0.0022*1336.0/100;
+XH2LOSS('FR','IE') = 0.0022*1057.0/100;
+XH2LOSS('IE','FR') = 0.0022*1057.0/100;
+XH2LOSS('GR','IT') = 0.0022*994.7/100;
+XH2LOSS('IT','GR') = 0.0022*994.7/100;
+XH2LOSS('HR','ME') = 0.0022*339.8/100;
+XH2LOSS('ME','HR') = 0.0022*339.8/100;
+XH2LOSS('IT','ME') = 0.0022*577.4/100;
+XH2LOSS('ME','IT') = 0.0022*577.4/100;
+XH2LOSS('IT','MT') = 0.0022*772.6/100;
+XH2LOSS('MT','IT') = 0.0022*772.6/100;
+XH2LOSS('NL','NO2') = 0.0022*783.0/100;
+XH2LOSS('NO2','NL') = 0.0022*783.0/100;
+XH2LOSS('NO1','SE2') = 0.0022*403.0/100;
+XH2LOSS('SE2','NO1') = 0.0022*403.0/100;
+XH2LOSS('NO3','SE3') = 0.0022*470.0/100;
+XH2LOSS('SE3','NO3') = 0.0022*470.0/100;
+XH2LOSS('RO','RS') = 0.0022*377.3/100;
+XH2LOSS('RS','RO') = 0.0022*377.3/100;
+XH2LOSS('RO','SK') = 0.0022*522.4/100;
+XH2LOSS('SK','RO') = 0.0022*522.4/100;
